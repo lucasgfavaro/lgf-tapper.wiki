@@ -22,3 +22,8 @@ Pull mongodb Image and run it exposing host port 27017:
 * Create AWS Collection on springboot bootstrap if it does not exists
 * Populate Masters on bootsrap````
 
+Use Case Ideas:
+* Analyze Age to prevent Alcohol beverages
+* If the club member that is ordering does not match the one that is finally selected, add this member as part of the intimate circle of the selected one (Orderded on-behalf).
+* Analyze in background attendance frequencies to stablish consumption circles
+* Suggest in order selection beverages consumed in the past as well beverages consumed by intimate circle.
