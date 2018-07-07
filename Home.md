@@ -2,7 +2,9 @@ Welcome to the lgf-tapper wiki!
 
 # AWS Configuration 
 
-* Download AWS CLI
+* Download AWS CLI & Install (need Python - Check PIP version)
+* Configure Account Credentials:
+`$ aws configure`
 * Create AWS collection: 
 `$ aws rekognition create-collection --collection-id "tapper-club-members"`
 
