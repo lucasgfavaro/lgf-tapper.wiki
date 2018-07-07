@@ -27,7 +27,7 @@ Pull mongodb Image and run it exposing host port 27017:
 # TODO
 * Create DB on the fly in springboot
 * Create AWS Collection on springboot bootstrap if it does not exists
-* Populate Masters on bootsrap````
+* Populate Masters on bootsrap
 
 Use Case Ideas:
 * Analyze Age to prevent Alcohol beverages
@@ -35,6 +35,7 @@ Use Case Ideas:
 * Analyze in background attendance frequencies to stablish consumption circles
 * Suggest in order selection beverages consumed in the past as well beverages consumed by intimate circle.
 * Do not enable consumption physical deletion, only logical
+* Do not use index photos with low confidence rate
 
 # MUSTs
 * Historic consumption stored in cloud
