@@ -15,6 +15,13 @@ Pull mongodb Image and run it exposing host port 27017:
 
 `$ docker run --name tapper-mongo -p27017:27017 -d mongo:3.6.3`
 
+# Manage Mongo
+
+* Access mongo instance:
+
+`$ docker exec -it tapper-mongo bash`
+`$ mongo`
+
 ***
 
 # TODO
