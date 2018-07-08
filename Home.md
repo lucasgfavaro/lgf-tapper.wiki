@@ -6,8 +6,13 @@ Welcome to the lgf-tapper wiki!
 * Download AWS CLI & Install (need Python - Check PIP version)
 * Configure Account Credentials:
 `$ aws configure`
-* Create AWS collection: 
+* AWS collection operations: 
+
 `$ aws rekognition create-collection --collection-id "tapper-club-members"`
+
+`$ aws rekognition delete-collection --collection-id "tapper-club-members"` (for reset) 
+
+`$ aws rekognition list-faces --collection-id "tapper-club-members"` 
 
 # Install Docker CE
 
